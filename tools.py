@@ -14,7 +14,7 @@ def web_search(query: str) -> str:
     """
     Search the web for the given query and return the top result's title, URLs, and snippet.
     """
-    results = tavily.search(query=query, max_results=1)
+    results = tavily.search(query=query, max_results=5)
 
     out = []
     for r in results['results']:
